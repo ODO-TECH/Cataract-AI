@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cataract AI"
+  short_description: "Route OCR, VL, and MinerU image tasks"
+  default_prompt: "Use $cataract-ai to route this image request through OCR, VL, or MinerU."
