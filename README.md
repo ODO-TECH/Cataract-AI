@@ -1,5 +1,9 @@
 # Cataract AI
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
+
 Query-aware multimodal vision routing for OCR, vision-language models, and document parsing.
 
 Cataract AI chooses the smallest accurate pipeline for each image question instead of sending every image to a general-purpose vision model. It supports PaddleOCR v6 for exact text, MinerU for complex documents, and Qwen3-VL or any OpenAI-compatible vision endpoint for visual reasoning.
@@ -66,4 +70,4 @@ Never commit API keys, local provider configuration, or generated Python caches.
 
 ## License
 
-MIT License. See [LICENSE](LICENSE).
+MITNC-1.0 (MIT + NO CLAUDE) License. See [LICENSE](LICENSE).
